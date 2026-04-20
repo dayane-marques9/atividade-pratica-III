@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.topo {
+    background: lightblue;
+    padding: 20px;
+    text-align: center;
+}
+
+.abas {
+    display: flex;
+}
+
+..aba {
+    flex: 1;
+    background: lightgray;
+    padding: 15px;
+    text-align: center;
+}
+
+.conteudo {
+    flex: 1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px;
+}
+
+.bloco {
+    flex: 1 1 calc(50% - 10px);
+    background: lightgreen;ss
+    padding: 40px;
+    text-align: center;
+}

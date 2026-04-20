@@ -1,0 +1,68 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    display: flex;
+    height: 100vh;
+}
+
+.menu {
+    width: 200px;
+    background: lightgrey;
+    padding: 20px;
+}
+
+.principal {
+    flex: 1;
+    display: flex;
+
+    flex-direction: column;
+}
+
+.topo {
+    background: lightblue;
+    padding: 20px;
+}
+
+.conteudo {
+    flex: 1;
+    display: flex;
+
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+}
+
+.linha1 {
+    display: flex;
+    gap: 10px;
+}
+
+.limha1 .box {
+    flex: 1;
+    background: lightgreen;
+    padding: 40px;
+    text-align: center;
+}
+
+.linha2 {
+    display: flex;
+    gap: 10px;
+}
+
+.grande {
+    flex: 2;
+    background: lightcoral;
+    padding: 40px;
+    text-align: center;
+}
+
+.pequeno {
+    flex: 1;
+    background: lightgoldenrodyellow;
+    padding: 40px;
+    text-align: center;
+}
